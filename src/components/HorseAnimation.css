@@ -1,0 +1,68 @@
+.horse-container {
+  position: relative;
+  margin: 3rem 0;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.horse-silhouette {
+  position: relative;
+  z-index: 5;
+}
+
+.horse-body {
+  font-size: clamp(4rem, 12vw, 8rem);
+  filter: drop-shadow(0 0 20px rgba(255, 107, 53, 0.6));
+  position: relative;
+  z-index: 3;
+}
+
+.fire-mane {
+  position: absolute;
+  top: -20px;
+  left: -30px;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  z-index: 2;
+  filter: drop-shadow(0 0 15px rgba(255, 107, 53, 0.8));
+}
+
+.dust-cloud {
+  position: absolute;
+  bottom: 20px;
+  left: -50px;
+  font-size: clamp(2rem, 6vw, 3rem);
+  z-index: 1;
+  opacity: 0.6;
+}
+
+.fire-trail {
+  position: absolute;
+  top: 50%;
+  right: -80px;
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  z-index: 1;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 768px) {
+  .horse-container {
+    height: 150px;
+    margin: 2rem 0;
+  }
+  
+  .fire-mane {
+    top: -15px;
+    left: -20px;
+  }
+  
+  .dust-cloud {
+    bottom: 15px;
+    left: -30px;
+  }
+  
+  .fire-trail {
+    right: -50px;
+  }
+}

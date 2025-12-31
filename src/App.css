@@ -1,0 +1,136 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0c0c0c 0%, #1a0a0a 25%, #2d1b1b 50%, #1a0a0a 75%, #0c0c0c 100%);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content {
+  text-align: center;
+  z-index: 10;
+  position: relative;
+  padding: 2rem;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.main-title {
+  margin-bottom: 3rem;
+}
+
+.year-title {
+  font-family: 'Orbitron', monospace;
+  font-size: clamp(4rem, 15vw, 12rem);
+  font-weight: 900;
+  background: linear-gradient(45deg, #ff6b35, #f7931e, #ffcc02, #ff6b35);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: fireGradient 3s ease-in-out infinite;
+  text-shadow: 0 0 30px rgba(255, 107, 53, 0.5);
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(1.2rem, 4vw, 2.5rem);
+  color: #ffd700;
+  font-weight: 600;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+  letter-spacing: 2px;
+}
+
+.celebration {
+  margin: 3rem 0;
+}
+
+.happy-new-year {
+  font-family: 'Orbitron', monospace;
+  font-size: clamp(2rem, 8vw, 4rem);
+  color: #ff6b35;
+  margin-bottom: 1rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.blessing {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  color: #ffd700;
+  font-style: italic;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.zodiac-info {
+  margin-top: 4rem;
+  padding: 2rem;
+  background: rgba(255, 107, 53, 0.1);
+  border: 2px solid rgba(255, 107, 53, 0.3);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.fire-element {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  animation: flicker 2s ease-in-out infinite;
+}
+
+.zodiac-info p {
+  color: #ffd700;
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+@keyframes fireGradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes flicker {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    filter: hue-rotate(0deg);
+  }
+  25% {
+    transform: scale(1.1) rotate(-2deg);
+    filter: hue-rotate(10deg);
+  }
+  50% {
+    transform: scale(1.05) rotate(1deg);
+    filter: hue-rotate(-5deg);
+  }
+  75% {
+    transform: scale(1.08) rotate(-1deg);
+    filter: hue-rotate(15deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 1rem;
+  }
+  
+  .zodiac-info {
+    margin-top: 2rem;
+    padding: 1.5rem;
+  }
+}
